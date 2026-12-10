@@ -1,5 +1,5 @@
 [versions]
-xtc = "0.4.4-SNAPSHOT"
+xtc = "0.5.1-SNAPSHOT"
 node = "7.1.0"
 nodejs = "22.23.5"
 npm = "11.21.3"

@@ -5,7 +5,7 @@
  * Additionally, it contains a command line tool that communicates with the [UserEndpoint] web
  * service. To run it, use the following command:
  *
- *      xec auth.xqiz.it [server URI]
+ *      xtc run auth.xqiz.it [server URI]
  */
 @webcli.TerminalApp("User Authentication Management Tool", "auth> ", auth=Password)
 module auth.xqiz.it {

@@ -48,7 +48,7 @@ cd platform
 ```bash
 # Build and create distribution
 ./gradlew installDist  # depends on build in the Gradle lifecycle
-xec -L build/install/platform/lib build/install/platform/lib/kernel.xtc your_password
+xtc run -L build/install/platform/lib build/install/platform/lib/kernel.xtc your_password
 # Open https://xtc-platform.localhost.xqiz.it:8090
 # Stop via platformCLI or send shutdown request
 ```
@@ -112,14 +112,14 @@ platform.password=your_secure_password_here
 
 ```bash
 ./gradlew installDist
-xec -L build/install/platform/lib build/install/platform/lib/kernel.xtc your_password
+xtc run -L build/install/platform/lib build/install/platform/lib/kernel.xtc your_password
 ```
 
 Or if you configured password in `gradle.properties`:
 
 ```bash
 ./gradlew installDist
-xec -L build/install/platform/lib build/install/platform/lib/kernel.xtc $(grep platform.password $GRADLE_USER_HOME/gradle.properties | cut -d'=' -f2)
+xtc run -L build/install/platform/lib build/install/platform/lib/kernel.xtc $(grep platform.password $GRADLE_USER_HOME/gradle.properties | cut -d'=' -f2)
 ```
 
 The password chosen on first run encrypts the platform key storage and must be used for all subsequent runs.
@@ -149,7 +149,7 @@ Open in your browser:
 Use the platformCLI to shutdown cleanly:
 
 ```bash
-xec -L build/install/platform/lib build/install/platform/lib/platformCLI.xtc \
+xtc run -L build/install/platform/lib build/install/platform/lib/platformCLI.xtc \
   https://xtc-platform.localhost.xqiz.it:8090 admin:[password] shutdown
 ```
 
@@ -171,7 +171,7 @@ Control the platform from the command line:
 
 ```bash
 ./gradlew installDist  # Required first time
-xec -L build/install/platform/lib build/install/platform/lib/platformCLI.xtc \
+xtc run -L build/install/platform/lib build/install/platform/lib/platformCLI.xtc \
   https://xtc-platform.localhost.xqiz.it:8090 admin:[password]
 ```
 

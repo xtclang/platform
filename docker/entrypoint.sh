@@ -16,4 +16,4 @@ export JAVA_OPTS="${JAVA_OPTS:--Xmx2g -Xms512m}"
 # Construct the final command to execute your application
 # "$@" expands to all arguments passed to the entrypoint script (which come from CMD)
 # "${PASSWORD}" will be correctly expanded by this shell script.
-exec xec "$@" "${PASSWORD}"
+exec xtc run "$@" "${PASSWORD}"

@@ -71,7 +71,7 @@ WORKDIR "${PLATFORM_HOME}"
 ENV PASSWORD=""
 ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
 
-# Set the default arguments for your application (xec).
+# Set the default arguments for your application (xtc run).
 # These arguments ("-L", ".", "./kernel.xtc") will be passed to your entrypoint.sh script as "$@".
 # The password will be appended by the entrypoint.sh script.
 CMD ["-L", "./lib", "./lib/kernel.xtc"]

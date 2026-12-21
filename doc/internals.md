@@ -138,7 +138,7 @@ shutdown
 
 Or start platformCLI and run shutdown in one command:
 ```bash
-xec -L build/install/platform/lib build/install/platform/lib/platformCLI.xtc \
+xtc run -L build/install/platform/lib build/install/platform/lib/platformCLI.xtc \
   https://xtc-platform.localhost.xqiz.it:8090 admin:[password] shutdown
 ```
 
@@ -228,7 +228,7 @@ The `installDist` task:
 
 **When to use:**
 - Creating a deployable distribution
-- Running with `xec` directly
+- Running with `xtc run` directly
 
 ## platformCLI
 
@@ -253,7 +253,7 @@ It communicates with the platform via REST endpoints.
 ### Usage
 
 ```bash
-xec -L build/install/platform/lib build/install/platform/lib/platformCLI.xtc \
+xtc run -L build/install/platform/lib build/install/platform/lib/platformCLI.xtc \
   https://xtc-platform.localhost.xqiz.it:8090 admin:[password]
 ```
 

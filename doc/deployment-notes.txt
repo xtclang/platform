@@ -27,9 +27,9 @@ nginxrestartd
 
 *** start the "receiver" app
 +++ TEMPORARY: ensure there is an entry in host file at linux30: "192.168.1.30 linux30"
-nohup xec -L xqiz.it/lib receiver.nginx.xqiz.it linux30:8081/8091 :80/443 http://192.168.1.31 /home/ops/nginx >> receiver.out&
+nohup xtc run -L xqiz.it/lib receiver.nginx.xqiz.it linux30:8081/8091 :80/443 http://192.168.1.31 /home/ops/nginx >> receiver.out&
 --- TEMPORARY
-nohup xec -L xqiz.it/lib receiver.nginx.xqiz.it 192.168.1.30:8081/8091 :80/443 http://192.168.1.31 /home/ops/nginx >> receiver.out&
+nohup xtc run -L xqiz.it/lib receiver.nginx.xqiz.it 192.168.1.30:8081/8091 :80/443 http://192.168.1.31 /home/ops/nginx >> receiver.out&
 
 *** ssh ops@linux31 ***
 
@@ -51,6 +51,6 @@ nohup xec -L xqiz.it/lib receiver.nginx.xqiz.it 192.168.1.30:8081/8091 :80/443 h
     sudo apt install certbot
 
 # start the platform in debug mode
-xec -L xqiz.it/lib/ kernel.xqiz.it $password
+xtc run -L xqiz.it/lib/ kernel.xqiz.it $password
 # or in "production" mode
-nohup xec -L xqiz.it/lib/ kernel.xqiz.it $password &> platform.out&
+nohup xtc run -L xqiz.it/lib/ kernel.xqiz.it $password &> platform.out&
